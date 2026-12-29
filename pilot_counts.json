@@ -1,0 +1,11 @@
+{
+  "original": {"normal": 23, "chd": 24},
+  "train": {"normal": 18, "chd": 19},
+  "augmented_additions": {"normal": 1, "chd": 0},
+  "test": {"normal": 5, "chd": 5},
+  "training_descriptors": 6643,
+  "visual_words": 100,
+  "selected_features": 12,
+  "svm": {"tn": 5, "fp": 0, "fn": 0, "tp": 5},
+  "qsvc": {"tn": 5, "fp": 0, "fn": 3, "tp": 2}
+}
