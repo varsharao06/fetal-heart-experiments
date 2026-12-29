@@ -1,0 +1,266 @@
+[
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics 0.38 \u00b7 SVM",
+    "split": "test",
+    "cell": 6,
+    "counts": [
+      6,
+      14,
+      2,
+      18
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics variant 1 \u00b7 QSVC",
+    "split": "test",
+    "cell": 6,
+    "counts": [
+      9,
+      11,
+      7,
+      13
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics 0.58 \u00b7 SVM",
+    "split": "test",
+    "cell": 7,
+    "counts": [
+      17,
+      3,
+      13,
+      7
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics variant 2 \u00b7 QSVC",
+    "split": "test",
+    "cell": 7,
+    "counts": [
+      11,
+      9,
+      7,
+      13
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics 0.55 \u00b7 SVM",
+    "split": "test",
+    "cell": 8,
+    "counts": [
+      14,
+      6,
+      11,
+      9
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics variant 3 \u00b7 QSVC",
+    "split": "test",
+    "cell": 8,
+    "counts": [
+      8,
+      12,
+      8,
+      12
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics 0.60 \u00b7 SVM",
+    "split": "test",
+    "cell": 9,
+    "counts": [
+      18,
+      2,
+      14,
+      6
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "Radiomics variant 4 \u00b7 QSVC",
+    "split": "test",
+    "cell": 9,
+    "counts": [
+      9,
+      11,
+      8,
+      12
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "15 words \u00b7 SVM",
+    "split": "test",
+    "cell": 10,
+    "counts": [
+      10,
+      10,
+      9,
+      11
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "15 words \u00b7 QSVC",
+    "split": "test",
+    "cell": 10,
+    "counts": [
+      13,
+      7,
+      13,
+      7
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "50 words \u00b7 SVM",
+    "split": "test",
+    "cell": 12,
+    "counts": [
+      13,
+      7,
+      9,
+      11
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "50 words \u00b7 QSVC",
+    "split": "test",
+    "cell": 12,
+    "counts": [
+      11,
+      9,
+      12,
+      8
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "25 words \u00b7 SVM",
+    "split": "test",
+    "cell": 13,
+    "counts": [
+      9,
+      11,
+      8,
+      12
+    ]
+  },
+  {
+    "study": "CARDIUM",
+    "method": "25 words \u00b7 QSVC",
+    "split": "test",
+    "cell": 13,
+    "counts": [
+      8,
+      12,
+      7,
+      13
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "50 words \u00b7 SVM",
+    "split": "validation",
+    "cell": 7,
+    "counts": [
+      33,
+      0,
+      0,
+      28
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "50 words \u00b7 SVM",
+    "split": "test",
+    "cell": 7,
+    "counts": [
+      23,
+      0,
+      0,
+      20
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "50 words \u00b7 QSVC",
+    "split": "test",
+    "cell": 7,
+    "counts": [
+      23,
+      0,
+      15,
+      5
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "Central region \u00b7 SVM",
+    "split": "test",
+    "cell": 8,
+    "counts": [
+      22,
+      1,
+      0,
+      20
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "Central region \u00b7 QSVC",
+    "split": "test",
+    "cell": 8,
+    "counts": [
+      13,
+      10,
+      5,
+      15
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "25 words \u00b7 SVM",
+    "split": "test",
+    "cell": 9,
+    "counts": [
+      23,
+      0,
+      0,
+      20
+    ]
+  },
+  {
+    "study": "Mixed",
+    "method": "25 words \u00b7 QSVC",
+    "split": "test",
+    "cell": 9,
+    "counts": [
+      19,
+      4,
+      6,
+      14
+    ]
+  },
+  {
+    "study": "Anomaly",
+    "method": "One-class SVM",
+    "split": "resubstitution + CHD",
+    "cell": 10,
+    "counts": [
+      268,
+      32,
+      6,
+      18
+    ]
+  }
+]
