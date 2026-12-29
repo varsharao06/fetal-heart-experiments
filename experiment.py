@@ -54,7 +54,7 @@ def check_manifest(rows, anomaly):
         raise ValueError("A source has a single label. Check source confounding.")
 
 
-def read_manifest(path, mode):
+def read_manifest(path, mode, *, word_features=descriptors):
     with path.open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))
     check_manifest(rows, mode == "anomaly")
@@ -74,7 +74,7 @@ def read_manifest(path, mode):
         if mode == "anomaly":
             v = regions(img, json.loads((path.parent / row["annotation"]).read_text()))
         elif mode == "words":
-            v = descriptors(img)
+            v = word_features(img)
         else:
             v = radiomics(img, wide=mode in ("r38", "r60"))
         x, y = splits[row["split"]]
