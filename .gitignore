@@ -20,3 +20,7 @@
 !/transfer_audit.py
 !/test_transfer_audit.py
 !/transfer_counts.txt
+!/REGIONS.md
+!/region_audit.py
+!/test_region_audit.py
+!/region_summary.json
