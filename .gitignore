@@ -16,3 +16,7 @@
 !/test_pilot.py
 !/pilot_counts.json
 !/PILOT.md
+!/TRANSFER.md
+!/transfer_audit.py
+!/test_transfer_audit.py
+!/transfer_counts.txt
