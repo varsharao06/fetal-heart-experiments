@@ -1,0 +1,9 @@
+[*] Target count: 200 Non_CHD and 200 CHD images.
+[*] Current existing files: Non_CHD [200] | CHD [200]
+[+] Target quotas reached for both classes!
+Non_CHD Images Copied : 200
+CHD Images Copied    : 200
+Total Dataset Size   : 400
+-> Non_CHD class count : 200
+-> CHD class count     : 200
+-> 1:1 Balance Ratio   : SUCCESS
